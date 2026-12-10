@@ -1,3 +1,7 @@
+নতুন PC-তে Python 3 (যেমন Python 3.15 বা সাম্প্রতিক ভার্সন) ইনস্টল করা না থাকলে অফিসিয়াল ওয়েবসাইট (python.org) থেকে ইনস্টল 
+
+ইনস্টল করার সময় "Add python.exe to PATH" বক্সে অবশ্যই টিক দিয়ে
+
 pip install playwright pandas openpyxl
 python -m playwright install chromium
 
