@@ -1,0 +1,16 @@
+pip install playwright pandas openpyxl
+python -m playwright install chromium
+
+(playwright কমান্ড না পেলে python -m playwright install chromium )
+
+
+ধাপ ৪: Debug Mode-এ Chrome চালু করা
+নতুন PC-তে স্ক্রিপ্ট চালানোর আগে Win + R চেপে cmd লিখে Enter দিয়ে নিচের কমান্ড চালান:
+
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-port=9222 --user-data-dir="C:\ChromeDebug"
+
+ধাপ ৫: স্ক্রিপ্ট রান করা
+এবার PowerShell বা CMD :
+
+PowerShell
+python migrams_download.py
